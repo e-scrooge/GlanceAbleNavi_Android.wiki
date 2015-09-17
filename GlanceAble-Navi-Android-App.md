@@ -1,1 +1,1 @@
-Welcome to the GlanceAbleNavi_Android wiki!
+h1. 実装機能
